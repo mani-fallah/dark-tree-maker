@@ -1,0 +1,42 @@
+.task {
+  cursor: pointer;
+  min-width: 150px;
+  min-height: 60px;
+  background: #1E3A8A;
+  color: white;
+  text-align: center;
+  padding: 15px 20px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-right: 40px; /* فاصله بین تسک و مراحل */
+}
+
+.steps {
+  min-width: 220px;
+  min-height: 50px;
+  background: white;
+  color: #1E3A8A;
+  border: 2px solid #1E3A8A;
+  margin-bottom: 15px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.hidden{
+  display: none;
+}
+.task-container{
+  display: flex; align-items: center; margin-bottom: 40px
+}
+.steps-containter{
+  display: flex; flex-direction: column; gap: 15px
+}

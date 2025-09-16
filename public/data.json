@@ -1,0 +1,35 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "راه‌اندازی پروژه Angular",
+      "steps": [
+        { "id": 1, "description": "ایجاد پروژه با Angular CLI" },
+        { "id": 2, "description": "نصب وابستگی‌ها با npm" },
+        { "id": 3, "description": "اجرای پروژه و تست اولیه" }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "اضافه کردن LeaderLine",
+      "steps": [
+        { "id": 1, "description": "نصب پکیج leader-line با npm" },
+        { "id": 2, "description": "اضافه کردن اسکریپت به angular.json یا استفاده از import" },
+        { "id": 3, "description": "ایجاد اتصال بین دو باکس در یک کامپوننت" },
+        { "id": 4, "description": "اتصال Box2 به Box1" },
+        { "id": 5, "description": "اتصال Box2 به Box3" }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "ایجاد سه باکس متصل",
+      "steps": [
+        { "id": 1, "description": "ایجاد Box1, Box2, Box3 در HTML" },
+        { "id": 2, "description": "اتصال Box2 به Box1" },
+        { "id": 3, "description": "اتصال Box2 به Box3" },
+        { "id": 4, "description": "اتصال Box2 به Box1" },
+        { "id": 5, "description": "اتصال Box2 به Box3" }
+      ]
+    }
+  ]
+}
